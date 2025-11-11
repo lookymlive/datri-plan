@@ -88,7 +88,7 @@ Este proyecto está bajo la Licencia MIT - ver el archivo LICENSE.md para más d
 ## 📞 Contacto
 
 - Website: [sitio-web-datri]
-- Email: [contacto@datri.com]
+- Email: [lookymlive@gmail.com.com]
   {
     files: ['**/*.{ts,tsx}'],
     extends: [
@@ -141,28 +141,5 @@ export default defineConfig([
     },
   },
 ])
-```
-\n<!-- incremental commit 2 -->
-\n<!-- incremental commit 3 -->
-\n<!-- incremental commit 4 -->
-\n<!-- incremental commit 5 -->
-\n<!-- incremental commit 6 -->
-\n<!-- incremental commit 7 -->
-\n<!-- incremental commit 8 -->
-\n<!-- incremental commit 9 -->
-\n<!-- incremental commit 10 -->
-\n<!-- incremental commit 11 -->
-\n<!-- incremental commit 12 -->
-\n<!-- incremental commit 13 -->
-\n<!-- incremental commit 14 -->
-\n<!-- incremental commit 15 -->
-\n<!-- incremental commit 16 -->
-\n<!-- incremental commit 17 -->
-\n<!-- incremental commit 18 -->
-\n<!-- incremental commit 19 -->
-\n<!-- incremental commit 20 -->
-\n<!-- incremental commit 21 -->
-\n<!-- incremental commit 22 -->
-\n<!-- incremental commit 23 -->
-\n<!-- incremental commit 24 -->
-\n<!-- incremental commit 25 -->
+
+
